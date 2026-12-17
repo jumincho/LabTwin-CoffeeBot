@@ -1,0 +1,193 @@
+{
+  "run": {
+    "actor_calls": 2132,
+    "path_m": 12.996154452873519,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.009009385502571,
+    "margin_mm": 0.9909906144974284,
+    "independent_s": 2.2,
+    "drift_mm": 0.0006136223191335866,
+    "last_sec_hand_distance_mm": 266.29608171365373,
+    "max_free_tilt_deg": 0.0001407872483793027,
+    "servo_max_error_mm": 0.0023803832784284958,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 84.9,
+    "min_pelvis_m": 0.6412574648857117
+  },
+  "ablated": {
+    "actor_calls": 2123,
+    "path_m": 12.991868789512186,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 20.98486790737689,
+    "margin_mm": -13.98486790737689,
+    "independent_s": 2.2,
+    "drift_mm": 0.0006165543351249426,
+    "last_sec_hand_distance_mm": 266.2966673654366,
+    "max_free_tilt_deg": 0.0001398156990327502,
+    "servo_max_error_mm": 0.002923018639397705,
+    "success": false,
+    "lost_ml": 31.38862654503537,
+    "release_clip_s": 44.22,
+    "min_pelvis_m": 0.641281247138977
+  },
+  "social": {
+    "actor_calls": 2434,
+    "path_m": 13.297902506321764,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.103425831279896,
+    "margin_mm": 0.8965741687201028,
+    "independent_s": 2.22,
+    "drift_mm": 0.0009862087301363322,
+    "last_sec_hand_distance_mm": 266.2958050688701,
+    "max_free_tilt_deg": 0.00016392009328230665,
+    "servo_max_error_mm": 0.002608936423713342,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 50.44,
+    "min_pelvis_m": 0.6412529945373535,
+    "min_finger_to_pedestrian_axis_m": 0.823041744646676,
+    "min_pelvis_to_seat_center_m": 0.6605943918406397,
+    "events": {
+      "crossing": {
+        "first": 19.5,
+        "last": 22.64,
+        "zero_command_s": 2.6
+      },
+      "seat": {
+        "first": 37.24,
+        "last": 39.84,
+        "zero_command_s": 2.06
+      }
+    }
+  },
+  "blind": {
+    "lost_ml": 84.58545607380707,
+    "release_clip_s": null,
+    "min_pelvis_m": 0.433389276266098,
+    "min_finger_to_pedestrian_axis_m": 0.1677575660388551,
+    "min_pelvis_to_seat_center_m": 4.424718161231537,
+    "events": {
+      "crossing": {
+        "first": 20.8,
+        "last": 23.14,
+        "zero_command_s": 0.0
+      }
+    }
+  },
+  "careful": {
+    "actor_calls": 2521,
+    "path_m": 13.407111454854656,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.241528289622551,
+    "margin_mm": 0.7584717103774489,
+    "independent_s": 2.2,
+    "drift_mm": 0.0015029046893328185,
+    "last_sec_hand_distance_mm": 266.2957484737562,
+    "max_free_tilt_deg": 0.00017279163701650808,
+    "servo_max_error_mm": 0.002608936423713342,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 52.18000000000001,
+    "min_pelvis_m": 0.6412529945373535,
+    "min_finger_to_pedestrian_axis_m": 0.42360531980100663,
+    "min_pelvis_to_seat_center_m": 0.6690526534906385,
+    "events": {
+      "crossing": {
+        "first": 20.8,
+        "last": 25.62,
+        "zero_command_s": 4.28
+      },
+      "seat": {
+        "first": 38.96,
+        "last": 41.56,
+        "zero_command_s": 2.06
+      }
+    }
+  },
+  "rush": {
+    "actor_calls": 2407,
+    "path_m": 13.236183461984417,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.279489383709485,
+    "margin_mm": 0.720510616290514,
+    "independent_s": 2.22,
+    "drift_mm": 0.0008244299227777776,
+    "last_sec_hand_distance_mm": 266.2955285805975,
+    "max_free_tilt_deg": 0.00010832500223664281,
+    "servo_max_error_mm": 0.003061082216219754,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 49.900000000000006,
+    "min_pelvis_m": 0.641258716583252,
+    "min_finger_to_pedestrian_axis_m": 0.6343062738476437,
+    "min_pelvis_to_seat_center_m": 0.6601354272900093,
+    "events": {
+      "seat": {
+        "first": 36.64,
+        "last": 39.24,
+        "zero_command_s": 2.06
+      },
+      "door": {
+        "first": 18.64,
+        "last": 20.72,
+        "zero_command_s": 1.54
+      }
+    },
+    "wet_low_ankle_samples": 0,
+    "foot_low_min_x_m": 1.5607166290283203
+  },
+  "slip": {
+    "actor_calls": 2130,
+    "path_m": 12.986490386753367,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.275031281312952,
+    "margin_mm": 0.7249687186870477,
+    "independent_s": 2.2,
+    "drift_mm": 0.0007376510004522045,
+    "last_sec_hand_distance_mm": 266.2959051842722,
+    "max_free_tilt_deg": 8.930407041378228e-05,
+    "servo_max_error_mm": 0.003061082216219754,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 44.36,
+    "min_pelvis_m": 0.641258716583252,
+    "min_finger_to_pedestrian_axis_m": 2.219183488104255,
+    "min_pelvis_to_seat_center_m": 0.6615172786966613,
+    "events": {},
+    "wet_low_ankle_samples": 99,
+    "foot_low_min_x_m": 1.0503103733062744
+  },
+  "rapid": {
+    "actor_calls": 2407,
+    "path_m": 13.236183461984417,
+    "filled_ml": 156.99166808518916,
+    "peak_mm": 6.279489383709485,
+    "margin_mm": 0.720510616290514,
+    "independent_s": 2.22,
+    "drift_mm": 0.0008244299227777776,
+    "last_sec_hand_distance_mm": 266.2955285805975,
+    "max_free_tilt_deg": 0.00010832500223664281,
+    "servo_max_error_mm": 0.003061082216219754,
+    "success": true,
+    "lost_ml": 0.0,
+    "release_clip_s": 49.900000000000006,
+    "min_pelvis_m": 0.641258716583252,
+    "min_finger_to_pedestrian_axis_m": 0.6343062738476437,
+    "min_pelvis_to_seat_center_m": 0.6601354272900093,
+    "events": {
+      "seat": {
+        "first": 36.64,
+        "last": 39.24,
+        "zero_command_s": 2.06
+      },
+      "door": {
+        "first": 18.64,
+        "last": 20.72,
+        "zero_command_s": 1.54
+      }
+    },
+    "wet_low_ankle_samples": 0,
+    "foot_low_min_x_m": 1.5607166290283203
+  }
+}

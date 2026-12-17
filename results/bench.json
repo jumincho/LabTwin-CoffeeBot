@@ -1,0 +1,34 @@
+{
+  "zero": {
+    "n": 1024,
+    "seed": 73091,
+    "rms_mean_mm": 1224.5520132232177,
+    "max_wave_mean_mm": 0.8652985921501256,
+    "no_overflow": 1024,
+    "tracking_and_no_overflow": 0
+  },
+  "early": {
+    "n": 1024,
+    "seed": 73091,
+    "rms_mean_mm": 69.88791340601016,
+    "max_wave_mean_mm": 2.994530663851004,
+    "no_overflow": 1024,
+    "tracking_and_no_overflow": 34
+  },
+  "without_wave_observations": {
+    "n": 1024,
+    "seed": 73091,
+    "rms_mean_mm": 2.2769793708156256,
+    "max_wave_mean_mm": 10.714407754470816,
+    "no_overflow": 164,
+    "tracking_and_no_overflow": 164
+  },
+  "trained": {
+    "n": 1024,
+    "seed": 73091,
+    "rms_mean_mm": 11.66830337065239,
+    "max_wave_mean_mm": 4.251044097202641,
+    "no_overflow": 1009,
+    "tracking_and_no_overflow": 1008
+  }
+}

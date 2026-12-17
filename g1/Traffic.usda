@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "Lab"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "Lab" (
+    prepend references = @../coffee/BrewFloor.usdc@
+){
+    over "box23" (active = false) {}
+}

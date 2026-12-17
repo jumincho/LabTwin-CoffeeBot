@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "g1"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "g1" (
+    prepend references = @./g1_minimal.usd@
+){
+    over "right_four_link" {
+        def Sphere "finger_pad" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        ){
+            double radius = 0.010
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double3 xformOp:translate = (0.043,0,0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            token visibility = "invisible"
+        }
+    }
+}

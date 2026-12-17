@@ -1,0 +1,13 @@
+__pycache__/
+*.pt
+*.mp4
+*.npz
+*.usdc
+*.usd
+g1/Controls.usda
+g1/Wet.usda
+coffee/
+g1/*_frames/
+g1/*.json
+!g1/hand_policy.json
+!g1/risk.json
