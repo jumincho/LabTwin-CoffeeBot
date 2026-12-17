@@ -46,6 +46,9 @@ def main():
     if not proof and tag=='ablated':steps=range(80,700,2)
     if not proof and tag=='v2':steps=range(end-290,end,2)
     movie='preview.mp4' if proof else tag+'.mp4'
+    if os.getenv('MATCH') and tag in ['blind','careful']:
+        steps=range(920,min(end+1,1460),2)
+        movie=tag+'_match.mp4'
     enc=write_frames(str(base/movie),(width,height),fps=25,codec='libx264',macro_block_size=1,quality=None,output_params=['-crf','16','-preset','fast','-movflags','+faststart'])
     enc.send(None)
     prev=-1

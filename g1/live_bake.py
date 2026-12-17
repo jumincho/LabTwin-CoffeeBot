@@ -129,6 +129,7 @@ cups,head,waves=drink['cup'],drink['yaw'],drink['wave']
 cuts=[0,2.25,4.0,5.6,8.03,10.4,14.8,19.6,24.2,29.8,34.1,38.8]
 def camera(i):
     t=rec_step[i]/50;x,y,z=track[i];a=yaw[i];d=np.array([np.cos(a),np.sin(a),0.]);right=np.array([np.sin(a),-np.cos(a),0.])
+    if os.getenv('MATCH') and tag in ('blind','careful'):return (.79,7.70,2.045),(2.225,6.637,.76),33
     if t<1.85:return (6.78,9.61,1.46),(4.81,10.74,.719),30
     if t<6.42:return (5.49,10.54,1.23),(4.93,10.97,.85),33
     if t<10.67:return (4.69,10.56,1.293),(4.94,11.012,.855),30
@@ -143,7 +144,7 @@ def camera(i):
     if t<41.35:return (4.80,10.885,.915),(5.,11.038,.844),44
     if t<43.68:return (5.48,10.752,1.046),(5.,10.956,.85),45
     if tag in ('ablated','v2') and 43.68<t<56.5:
-        return np.array([x,y,1.18])+d*1.07+right*.78,cups[i],41
+        return (6.69,9.69,1.32),(5.003,10.49,.852),47
     if t<48.6:return (6.74,9.83,1.26),(5.,10.54,.74),27
     if t<54.6:return (4.52,7.78,1.3),(x,y,.772),max(14,min(31,(y-7.78)*12))
     if traffic:
