@@ -1,10 +1,49 @@
 # LabTwin CoffeeBot
 
-A simulated Unitree G1 prepares espresso, carries a paper cup on foot and releases it on a lab desk. The study compares policies at matched start poses and goal positions. People, doors, chairs and floor conditions vary across trials.
+## 커피 한 잔을 옮기는 법
+
+Unitree G1이 커피머신에서 세척수를 받고, 원두통을 열어 잔량을 확인한 뒤 에스프레소를 뽑습니다. 두 손가락으로 종이컵을 잡고 사람, 문, 의자와 젖은 바닥을 지나 책상에 내려놓는 과정을 시뮬레이션했습니다.
+
+**[다른 AI와 편집을 시작하는 방법](HANDOFF.ko.md)**
+
+[제출 보고서 PDF](submission/202655251_report.pdf)　[소리 포함 비교 영상 MP4 내려받기](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/submission/202655251_video.mp4)　[본문과 그래프 읽기](report/manuscript.ko.md)
+
+[![커피를 들고 통로로 돌아서는 로봇](report/images/page-01-1.jpg)](submission/202655251_video.mp4)
+
+| 작업 | 시작할 파일 |
+|---|---|
+| 글과 표 수정 | [한국어 원고](report/manuscript.ko.md), [인쇄용 HTML](report/index.html), [편집 안내](report/README.md) |
+| 영상과 음향 편집 | [장면별 시간표](editing/sections.csv), [영상 편집 안내](editing/README.md) |
+| 수치 검산 | [조건별 결과와 학습 기록](experiments/README.md), [재계산한 요약](experiments/summary.json) |
+| 제어와 훈련 코드 검토 | [실험 코드와 정책 가중치](methods/README.md), [기초 계산 예제](paper_cup/README.md) |
+
+### 같은 1,024개 장면에서 운반을 비교한 결과
+
+| 비교 조건 | 성공 | 성공률 |
+|---|---:|---:|
+| 운반 학습 전 | 132 | 12.89% |
+| 기본 경로 학습 | 882 | 86.13% |
+| 기존 유형 반복 | 829 | 80.96% |
+| 복합 상황 훈련 후 주변 관측 제한 | 987 | 96.39% |
+| 복합 상황 훈련 | 993 | 96.97% |
+
+손 조작까지 초기화한 여섯 번째 조건은 전원을 켜지 못해 성공이 없었습니다. 위 표는 같은 손 조작과 내려놓기 정책으로 커피를 든 뒤 이동하는 능력을 비교합니다. 복합 상황 훈련 후에도 31건은 실패했고 그중 22건은 문과 의자가 함께 움직이는 조건이었습니다. 이 숫자는 16가지 조건을 같은 수로 섞어 만든 시뮬레이션의 결과입니다.
+
+### 빠른 검증
+
+Python 3.11 이상에서 NumPy를 설치하면 시험 조건, 정책 출력, 집계와 영상 시간표를 CPU로 확인할 수 있습니다.
+
+```sh
+python -m pip install numpy
+python tools/verify.py
+python tools/package.py --zip
+```
+
+두 번째 스크립트는 제출 PDF와 MP4만 담은 `build/202655251_hw2.zip`을 만듭니다.
 
 ## Paper cup experiment
 
-The cup stays a free rigid body through grasp, transport and release. The robot uses a two-finger gripper, a public walking policy and learned corrections for contact, motion and placement. A range check and the machine sequence use explicit rules. The public [method examples](paper_cup/README.md) isolate the liquid calculation, bean-level decision, delayed reward and PPO update. They run on synthetic inputs. The full laboratory scene, training runs, personal recordings and third-party assets remain private.
+The [editing guide](HANDOFF.ko.md) links the original submission, editable Korean paper, image and chart assets, frame measurements, sound cues, 1,024 matched scenes under six conditions and selected actor weights. The CPU checks run offline once NumPy is available. The [research code](methods/README.md) records the simulator and training logic. Rerunning the full experiment also requires the private 3D scene, licensed robot assets, simulator and training intermediates. A range check and the machine sequence use explicit rules. The cup remains a free rigid body through contact, walking and release. These are simulation results.
 
 ## Earlier demonstration
 
