@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<text x="43.00" y="186.00" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">70</text>
+<line x1="52.00" x2="710.00" y1="181.00" y2="181.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="43.00" y="136.33" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">80</text>
+<line x1="52.00" x2="710.00" y1="131.33" y2="131.33" stroke="#d4e1dd" stroke-width="1"/>
+<text x="43.00" y="86.67" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">90</text>
+<line x1="52.00" x2="710.00" y1="81.67" y2="81.67" stroke="#d4e1dd" stroke-width="1"/>
+<text x="43.00" y="37.00" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">100</text>
+<line x1="52.00" x2="710.00" y1="32.00" y2="32.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="60.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">0</text>
+<text x="139.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">320</text>
+<text x="218.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">640</text>
+<text x="297.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">960</text>
+<text x="376.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">1,280</text>
+<text x="455.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">1,600</text>
+<text x="534.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">1,920</text>
+<text x="613.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">2,240</text>
+<text x="692.00" y="204.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">2,560</text>
+<text x="9.00" y="15.00" text-anchor="start" style="font-size:14px;fill:#132d33;font-weight:700">검증 통과율 (%)</text>
+<text x="778.00" y="206.00" text-anchor="end" style="font-size:13px;fill:#516e74;font-weight:400">갱신 횟수</text>
+<polyline points="60.00,97.96 99.50,58.77 139.00,62.27 178.50,50.24 218.00,40.15 257.50,49.07 297.00,47.91 336.50,47.91 376.00,49.07 415.50,46.74 455.00,51.40 494.50,47.13 534.00,40.92 573.50,47.13 613.00,45.58 652.50,39.37 692.00,44.42" fill="none" opacity="1" stroke="#0a7869" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="60.00" cy="97.96" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="99.50" cy="58.77" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="139.00" cy="62.27" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="178.50" cy="50.24" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="218.00" cy="40.15" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="257.50" cy="49.07" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="297.00" cy="47.91" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="336.50" cy="47.91" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="376.00" cy="49.07" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="415.50" cy="46.74" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="455.00" cy="51.40" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="494.50" cy="47.13" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="534.00" cy="40.92" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="573.50" cy="47.13" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="613.00" cy="45.58" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="652.50" cy="39.37" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="692.00" cy="44.42" r="3" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="652.50" cy="39.37" r="6" fill="white" stroke="#0a7869" stroke-width="3"/>
+<line x1="347.00" x2="376.00" y1="10.00" y2="10.00" stroke="#0a7869" stroke-width="3"/>
+<text x="386.00" y="15.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">복합 상황 포함</text>
+<text x="715.00" y="49.42" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">97.5%</text>
+<polyline points="60.00,97.96 99.50,103.40 139.00,112.32 178.50,109.60 218.00,128.62 257.50,125.51 297.00,116.98 336.50,119.30 376.00,123.18 415.50,127.84 455.00,115.42 494.50,127.45 534.00,137.15 573.50,129.39 613.00,126.29 652.50,130.56 692.00,135.60" fill="none" opacity="1" stroke="#ab4931" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="60.00" cy="97.96" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="99.50" cy="103.40" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="139.00" cy="112.32" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="178.50" cy="109.60" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="218.00" cy="128.62" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="257.50" cy="125.51" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="297.00" cy="116.98" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="336.50" cy="119.30" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="376.00" cy="123.18" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="415.50" cy="127.84" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="455.00" cy="115.42" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="494.50" cy="127.45" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="534.00" cy="137.15" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="573.50" cy="129.39" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="613.00" cy="126.29" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="652.50" cy="130.56" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="692.00" cy="135.60" r="3" fill="#ab4931" stroke="none" stroke-width="0"/>
+<circle cx="99.50" cy="103.40" r="6" fill="white" stroke="#ab4931" stroke-width="3"/>
+<line x1="549.00" x2="578.00" y1="10.00" y2="10.00" stroke="#ab4931" stroke-width="3"/>
+<text x="588.00" y="15.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">기존 유형 반복</text>
+<text x="715.00" y="140.60" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">79.1%</text>
+</svg>

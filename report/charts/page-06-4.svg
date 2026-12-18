@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 221" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<text x="34.00" y="180.00" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">0</text>
+<line x1="44.00" x2="770.00" y1="175.00" y2="175.00" stroke="#d4e1dd" stroke-width="1.0"/>
+<text x="34.00" y="147.50" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">25</text>
+<line x1="44.00" x2="770.00" y1="142.50" y2="142.50" stroke="#d4e1dd" stroke-width="1.0"/>
+<text x="34.00" y="115.00" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">50</text>
+<line x1="44.00" x2="770.00" y1="110.00" y2="110.00" stroke="#d4e1dd" stroke-width="1.0"/>
+<text x="34.00" y="82.50" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">75</text>
+<line x1="44.00" x2="770.00" y1="77.50" y2="77.50" stroke="#d4e1dd" stroke-width="1.0"/>
+<text x="34.00" y="50.00" text-anchor="end" style="font-size:14px;fill:#516e74;font-weight:400">100</text>
+<line x1="44.00" x2="770.00" y1="45.00" y2="45.00" stroke="#d4e1dd" stroke-width="1.0"/>
+<rect x="60.00" y="175.00" width="36.00" height="0.00" fill="#356e97" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="78.00" y="167.00" text-anchor="middle" style="font-size:13.8px;fill:#356e97;font-weight:700">0회</text>
+<text x="78.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">0</text>
+<line x1="60.00" x2="96.00" y1="175.00" y2="175.00" stroke="#356e97" stroke-width="3.0"/>
+<rect x="120.50" y="175.00" width="36.00" height="0.00" fill="#356e97" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="138.50" y="167.00" text-anchor="middle" style="font-size:13.8px;fill:#356e97;font-weight:700">0회</text>
+<text x="138.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">6</text>
+<line x1="120.50" x2="156.50" y1="175.00" y2="175.00" stroke="#356e97" stroke-width="3.0"/>
+<rect x="181.00" y="175.00" width="36.00" height="0.00" fill="#356e97" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="199.00" y="167.00" text-anchor="middle" style="font-size:13.8px;fill:#356e97;font-weight:700">0회</text>
+<text x="199.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">14</text>
+<line x1="181.00" x2="217.00" y1="175.00" y2="175.00" stroke="#356e97" stroke-width="3.0"/>
+<rect x="241.50" y="175.00" width="36.00" height="0.00" fill="#356e97" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="259.50" y="167.00" text-anchor="middle" style="font-size:13.8px;fill:#356e97;font-weight:700">0회</text>
+<text x="259.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">17</text>
+<line x1="241.50" x2="277.50" y1="175.00" y2="175.00" stroke="#356e97" stroke-width="3.0"/>
+<rect x="302.00" y="175.00" width="36.00" height="0.00" fill="#356e97" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="320.00" y="167.00" text-anchor="middle" style="font-size:13.8px;fill:#356e97;font-weight:700">0회</text>
+<text x="320.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">19</text>
+<line x1="302.00" x2="338.00" y1="175.00" y2="175.00" stroke="#356e97" stroke-width="3.0"/>
+<rect x="362.50" y="110.00" width="36.00" height="65.00" fill="#ab4931" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="380.50" y="102.00" text-anchor="middle" style="font-size:13.8px;fill:#ab4931;font-weight:700">16회</text>
+<text x="380.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">20</text>
+<rect x="423.00" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="441.00" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="441.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">21</text>
+<rect x="483.50" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="501.50" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="501.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">23</text>
+<rect x="544.00" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="562.00" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="562.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">30</text>
+<rect x="604.50" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="622.50" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="622.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">50</text>
+<rect x="665.00" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="683.00" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="683.00" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">90</text>
+<rect x="725.50" y="45.00" width="36.00" height="130.00" fill="#0a7869" rx="1.2" stroke="none" stroke-width="0"/>
+<text x="743.50" y="37.00" text-anchor="middle" style="font-size:13.8px;fill:#0a7869;font-weight:700">32회</text>
+<text x="743.50" y="197.00" text-anchor="middle" style="font-size:15px;fill:#132d33;font-weight:400">103</text>
+<text x="0.00" y="15.00" text-anchor="start" style="font-size:14px;fill:#132d33;font-weight:700">추출 비율 (%)</text>
+<text x="780.00" y="217.00" text-anchor="end" style="font-size:13.2px;fill:#516e74;font-weight:400">설정한 원두량 (g)</text>
+</svg>

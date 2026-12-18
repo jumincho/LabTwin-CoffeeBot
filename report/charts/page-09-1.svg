@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 251" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<line x1="226.00" x2="226.00" y1="22.00" y2="245.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="226.00" y="15.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">0</text>
+<line x1="344.72" x2="344.72" y1="22.00" y2="245.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="344.72" y="15.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">32</text>
+<line x1="463.44" x2="463.44" y1="22.00" y2="245.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="463.44" y="15.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">64</text>
+<line x1="582.16" x2="582.16" y1="22.00" y2="245.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="582.16" y="15.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">96</text>
+<line x1="700.88" x2="700.88" y1="22.00" y2="245.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="700.88" y="15.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">128</text>
+<text x="2.00" y="48.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:400">보행자가 늦게 돌아섬</text>
+<rect x="226.00" y="34.00" width="374.71" height="18.00" fill="#356e97" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="609.71" y="48.00" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">101회</text>
+<text x="2.00" y="84.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:400">문이 열린 뒤 의자가 움직임</text>
+<rect x="226.00" y="70.00" width="437.78" height="18.00" fill="#356e97" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="672.78" y="84.00" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">118회</text>
+<text x="2.00" y="120.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:400">뛰어오는 사람과 젖은 바닥</text>
+<rect x="226.00" y="106.00" width="367.29" height="18.00" fill="#356e97" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="602.29" y="120.00" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">99회</text>
+<text x="2.00" y="156.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:400">통로의 사람과 의자</text>
+<rect x="226.00" y="142.00" width="400.68" height="18.00" fill="#356e97" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="635.68" y="156.00" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">108회</text>
+<text x="2.00" y="192.00" text-anchor="start" style="font-size:15px;fill:#ab4931;font-weight:700">문 앞에서 두 사람이 교차</text>
+<rect x="226.00" y="178.00" width="3.71" height="18.00" fill="#ab4931" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="238.71" y="192.00" text-anchor="start" style="font-size:15px;fill:#ab4931;font-weight:700">1회</text>
+<text x="2.00" y="228.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:400">방향 전환과 젖은 바닥</text>
+<rect x="226.00" y="214.00" width="204.05" height="18.00" fill="#356e97" rx="1.7" stroke="none" stroke-width="0"/>
+<text x="439.05" y="228.00" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">55회</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 251" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<text x="166.00" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">0%</text>
+<line x1="166.00" x2="166.00" y1="26.00" y2="240.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="298.75" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">25%</text>
+<line x1="298.75" x2="298.75" y1="26.00" y2="240.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="431.50" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">50%</text>
+<line x1="431.50" x2="431.50" y1="26.00" y2="240.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="564.25" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">75%</text>
+<line x1="564.25" x2="564.25" y1="26.00" y2="240.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="697.00" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">100%</text>
+<line x1="697.00" x2="697.00" y1="26.00" y2="240.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="1.00" y="53.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">최대 4초 일찍</text>
+<rect x="166.00" y="32.00" width="521.52" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="695.52" y="43.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">220회</text>
+<rect x="166.00" y="50.00" width="514.41" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="688.41" y="61.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">217회</text>
+<text x="1.00" y="105.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">최대 4초 늦게</text>
+<rect x="166.00" y="84.00" width="476.48" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="650.48" y="95.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">201회</text>
+<rect x="166.00" y="102.00" width="412.47" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="586.47" y="113.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">174회</text>
+<text x="1.00" y="157.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">4초에서 8초 늦게</text>
+<rect x="166.00" y="136.00" width="429.07" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="603.07" y="147.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">181회</text>
+<rect x="166.00" y="154.00" width="229.94" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="403.94" y="165.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">97회</text>
+<text x="1.00" y="209.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">8초에서 12초 늦게</text>
+<rect x="166.00" y="188.00" width="467.00" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="641.00" y="199.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">197회</text>
+<rect x="166.00" y="206.00" width="367.43" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="541.43" y="217.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">155회</text>
+</svg>

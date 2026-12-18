@@ -1,0 +1,218 @@
+{
+  "conditions": 1024,
+  "runs": 6144,
+  "results": {
+    "before": {
+      "station": 0,
+      "contact": 894,
+      "fall": 728,
+      "drop": 0,
+      "invalid": 1,
+      "success": 0,
+      "spill": null,
+      "percent": 0.0
+    },
+    "pre": {
+      "station": 1024,
+      "contact": 891,
+      "fall": 721,
+      "drop": 749,
+      "invalid": 2,
+      "success": 132,
+      "spill": 855,
+      "percent": 12.89
+    },
+    "warm": {
+      "station": 1024,
+      "contact": 135,
+      "fall": 96,
+      "drop": 111,
+      "invalid": 1,
+      "success": 882,
+      "spill": 131,
+      "percent": 86.13
+    },
+    "single": {
+      "station": 1024,
+      "contact": 182,
+      "fall": 142,
+      "drop": 147,
+      "invalid": 1,
+      "success": 829,
+      "spill": 182,
+      "percent": 80.96
+    },
+    "blind": {
+      "station": 1024,
+      "contact": 8,
+      "fall": 2,
+      "drop": 4,
+      "invalid": 0,
+      "success": 987,
+      "spill": 32,
+      "percent": 96.39
+    },
+    "mix": {
+      "station": 1024,
+      "contact": 20,
+      "fall": 16,
+      "drop": 13,
+      "invalid": 0,
+      "success": 993,
+      "spill": 30,
+      "percent": 96.97
+    }
+  },
+  "paired_against_mix": {
+    "pre": {
+      "gained": 863,
+      "lost": 2,
+      "delta_pp": 84.08,
+      "ci95_pp": [
+        83.11,
+        85.06
+      ]
+    },
+    "warm": {
+      "gained": 132,
+      "lost": 21,
+      "delta_pp": 10.84,
+      "ci95_pp": [
+        9.47,
+        12.21
+      ]
+    },
+    "single": {
+      "gained": 170,
+      "lost": 6,
+      "delta_pp": 16.02,
+      "ci95_pp": [
+        14.45,
+        17.68
+      ]
+    },
+    "blind": {
+      "gained": 28,
+      "lost": 22,
+      "delta_pp": 0.59,
+      "ci95_pp": [
+        -0.59,
+        1.76
+      ]
+    }
+  },
+  "mix_by_family": [
+    {
+      "family": 0,
+      "name": "평상시 운반",
+      "n": 64,
+      "passed": 63,
+      "contact": 0
+    },
+    {
+      "family": 1,
+      "name": "보행자 동쪽 횡단",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 2,
+      "name": "보행자 서쪽 횡단",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 3,
+      "name": "멈칫하는 보행자",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 4,
+      "name": "문 개방과 달리기",
+      "n": 64,
+      "passed": 61,
+      "contact": 0
+    },
+    {
+      "family": 5,
+      "name": "뒤로 이동하는 의자",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 6,
+      "name": "좁은 통로에서 교차",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 7,
+      "name": "젖은 바닥",
+      "n": 64,
+      "passed": 62,
+      "contact": 0
+    },
+    {
+      "family": 8,
+      "name": "되돌아오는 사람",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 9,
+      "name": "두 보행자의 교차",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 10,
+      "name": "늦은 방향 전환",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 11,
+      "name": "문과 의자",
+      "n": 64,
+      "passed": 42,
+      "contact": 20
+    },
+    {
+      "family": 12,
+      "name": "달리기와 젖은 바닥",
+      "n": 64,
+      "passed": 62,
+      "contact": 0
+    },
+    {
+      "family": 13,
+      "name": "통로와 의자",
+      "n": 64,
+      "passed": 63,
+      "contact": 0
+    },
+    {
+      "family": 14,
+      "name": "문 앞 양방향 교차",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    },
+    {
+      "family": 15,
+      "name": "방향 전환과 젖은 바닥",
+      "n": 64,
+      "passed": 64,
+      "contact": 0
+    }
+  ]
+}

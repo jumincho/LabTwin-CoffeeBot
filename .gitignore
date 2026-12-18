@@ -11,3 +11,7 @@ g1/*_frames/
 g1/*.json
 !g1/hand_policy.json
 !g1/risk.json
+!/submission/202655251_video.mp4
+/build/
+node_modules/
+.env

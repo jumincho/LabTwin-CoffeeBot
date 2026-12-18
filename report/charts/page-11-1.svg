@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 188" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<text x="37.00" y="15.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">초기 정책에서 훈련</text>
+<line x1="38.00" x2="331.00" y1="151.00" y2="151.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="31.00" y="155.00" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">0</text>
+<line x1="38.00" x2="331.00" y1="94.42" y2="94.42" stroke="#d4e1dd" stroke-width="1"/>
+<text x="31.00" y="98.42" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">256</text>
+<line x1="38.00" x2="331.00" y1="37.85" y2="37.85" stroke="#d4e1dd" stroke-width="1"/>
+<text x="31.00" y="41.85" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">512</text>
+<text x="40.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">0회</text>
+<text x="183.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">108회</text>
+<text x="326.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">216회</text>
+<polyline points="40.00,132.66 55.89,128.24 71.78,109.89 87.67,108.57 103.56,105.69 119.44,103.26 135.33,102.60 151.22,99.95 167.11,99.06 183.00,96.41 198.89,82.71 214.78,78.51 230.67,72.55 246.56,69.45 262.44,70.56 278.33,70.33 294.22,69.23 310.11,68.57 326.00,65.69" fill="none" opacity="1" stroke="#0a7869" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="40.00" cy="132.66" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="55.89" cy="128.24" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="71.78" cy="109.89" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="87.67" cy="108.57" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="103.56" cy="105.69" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="119.44" cy="103.26" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="135.33" cy="102.60" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="151.22" cy="99.95" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="167.11" cy="99.06" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="183.00" cy="96.41" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="198.89" cy="82.71" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="214.78" cy="78.51" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="230.67" cy="72.55" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="246.56" cy="69.45" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="262.44" cy="70.56" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="278.33" cy="70.33" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="294.22" cy="69.23" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="310.11" cy="68.57" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<circle cx="326.00" cy="65.69" r="3.2" fill="#0a7869" stroke="none" stroke-width="0"/>
+<text x="336.00" y="69.69" text-anchor="start" style="font-size:15px;fill:#0a7869;font-weight:700">386</text>
+<text x="434.00" y="15.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">학습된 정책을 추가 훈련</text>
+<line x1="435.00" x2="728.00" y1="151.00" y2="151.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="428.00" y="155.00" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">0</text>
+<line x1="435.00" x2="728.00" y1="94.42" y2="94.42" stroke="#d4e1dd" stroke-width="1"/>
+<text x="428.00" y="98.42" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">256</text>
+<line x1="435.00" x2="728.00" y1="37.85" y2="37.85" stroke="#d4e1dd" stroke-width="1"/>
+<text x="428.00" y="41.85" text-anchor="end" style="font-size:12px;fill:#516e74;font-weight:400">512</text>
+<text x="437.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">0회</text>
+<text x="580.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">60회</text>
+<text x="723.00" y="172.00" text-anchor="middle" style="font-size:12px;fill:#516e74;font-weight:400">120회</text>
+<polyline points="437.00,48.23 460.83,48.68 484.67,47.13 508.50,49.12 532.33,48.68 556.17,48.01 580.00,48.23 603.83,48.23 627.67,48.90 651.50,48.23 675.33,47.79 699.17,48.46 723.00,48.23" fill="none" opacity="1" stroke="#356e97" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="437.00" cy="48.23" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="460.83" cy="48.68" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="484.67" cy="47.13" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="508.50" cy="49.12" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="532.33" cy="48.68" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="556.17" cy="48.01" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="580.00" cy="48.23" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="603.83" cy="48.23" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="627.67" cy="48.90" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="651.50" cy="48.23" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="675.33" cy="47.79" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="699.17" cy="48.46" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<circle cx="723.00" cy="48.23" r="3.2" fill="#356e97" stroke="none" stroke-width="0"/>
+<text x="733.00" y="52.23" text-anchor="start" style="font-size:15px;fill:#356e97;font-weight:700">465</text>
+</svg>

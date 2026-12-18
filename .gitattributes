@@ -1,0 +1,9 @@
+/submission/*.mp4 binary
+/submission/*.pdf binary
+/report/images/*.jpg binary
+/report/fonts/*.ttf binary
+/experiments/*.csv text eol=lf
+/editing/*.csv text eol=lf
+/report/*.html text eol=lf
+/report/*.md text eol=lf
+/report/charts/*.svg text eol=lf

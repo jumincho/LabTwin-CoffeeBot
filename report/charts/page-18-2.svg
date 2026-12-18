@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 245" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<rect x="6.00" y="5.00" width="207.00" height="217.00" fill="#f1eeea" rx="3" stroke="#d4e1dd" stroke-width="1"/>
+<circle cx="127.39" cy="115.16" r="14.1" fill="#b5c4cc" stroke="#516e74" stroke-width="1"/>
+<polyline points="159.69,32.28 120.97,37.03 124.23,63.62 162.95,58.87 159.69,32.28" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="149.01" cy="90.72" r="6.345" fill="#b5c4cc" stroke="#516e74" stroke-width="1"/>
+<polyline points="106.46,157.75 84.02,160.11 86.28,181.61 108.72,179.25 106.46,157.75" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="100.14,134.30 89.29,131.19 83.20,152.42 94.05,155.53 100.14,134.30" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="73.28,140.49 63.43,139.80 59.30,198.87 69.15,199.56 73.28,140.49" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="85.32,39.49 35.03,39.49 35.03,76.15 85.32,76.15 85.32,39.49" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="97.31,30.09 22.11,30.09 22.11,91.19 97.31,91.19 97.31,30.09" fill="#c3ced4" opacity="0.85" stroke="#516e74" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="133.03" cy="167.33" r="15.8" fill="#dff1e9" stroke="#0a7869" stroke-width="1.5"/>
+<circle cx="133.03" cy="167.33" r="2.9" fill="#0a7869" stroke="none" stroke-width="0"/>
+<polyline points="157.96,47.95 217.00,47.95 226.00,42.00 232.00,42.00" fill="none" opacity="1" stroke="#516e74" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="238.00" y="47.00" text-anchor="start" style="font-size:15px;fill:#516e74;font-weight:700">물병</text>
+<polyline points="143.39,115.16 217.00,115.16 226.00,114.00 232.00,114.00" fill="none" opacity="1" stroke="#516e74" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="238.00" y="119.00" text-anchor="start" style="font-size:15px;fill:#516e74;font-weight:700">캔</text>
+<polyline points="149.03,167.33 217.00,167.33 226.00,168.00 232.00,168.00" fill="none" opacity="1" stroke="#0a7869" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="238.00" y="173.00" text-anchor="start" style="font-size:15px;fill:#0a7869;font-weight:700">착지 중심</text>
+<text x="59.71" y="65.81" text-anchor="middle" style="font-size:14px;fill:#132d33;font-weight:700">인형</text>
+<line x1="248.00" x2="248.00" y1="208.00" y2="218.00" stroke="#516e74" stroke-width="1.2"/>
+<line x1="295.00" x2="295.00" y1="208.00" y2="218.00" stroke="#516e74" stroke-width="1.2"/>
+<line x1="248.00" x2="295.00" y1="213.00" y2="213.00" stroke="#516e74" stroke-width="1.6"/>
+<text x="310.00" y="218.00" text-anchor="start" style="font-size:13px;fill:#516e74;font-weight:400">10 cm</text>
+<text x="105.00" y="241.00" text-anchor="middle" style="font-size:14px;fill:#516e74;font-weight:400">책상 앞쪽</text>
+</svg>

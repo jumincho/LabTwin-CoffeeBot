@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 147" width="840" font-family="Noto Sans KR, Malgun Gothic, sans-serif" role="img" class="chart">
+<text x="166.00" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">0%</text>
+<line x1="166.00" x2="166.00" y1="26.00" y2="136.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="298.75" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">25%</text>
+<line x1="298.75" x2="298.75" y1="26.00" y2="136.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="431.50" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">50%</text>
+<line x1="431.50" x2="431.50" y1="26.00" y2="136.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="564.25" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">75%</text>
+<line x1="564.25" x2="564.25" y1="26.00" y2="136.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="697.00" y="17.00" text-anchor="middle" style="font-size:13px;fill:#516e74;font-weight:400">100%</text>
+<line x1="697.00" x2="697.00" y1="26.00" y2="136.00" stroke="#d4e1dd" stroke-width="1"/>
+<text x="1.00" y="53.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">일찍 등장</text>
+<rect x="166.00" y="32.00" width="526.26" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="700.26" y="43.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">222회</text>
+<rect x="166.00" y="50.00" width="519.15" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="693.15" y="61.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">219회</text>
+<text x="1.00" y="105.00" text-anchor="start" style="font-size:15px;fill:#132d33;font-weight:700">늦게 등장</text>
+<rect x="166.00" y="84.00" width="471.74" height="13.00" fill="#0a7869" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="645.74" y="95.00" text-anchor="start" style="font-size:14px;fill:#0a7869;font-weight:700">199회</text>
+<rect x="166.00" y="102.00" width="54.52" height="13.00" fill="#ab4931" rx="1.6" stroke="none" stroke-width="0"/>
+<text x="228.52" y="113.00" text-anchor="start" style="font-size:14px;fill:#ab4931;font-weight:700">23회</text>
+</svg>
