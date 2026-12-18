@@ -2,7 +2,7 @@
 import csv
 import json
 import sys
-from package import ROOT, check
+from package import ROOT, check, check_final
 sys.path[:0] = [str(ROOT / 'experiments'), str(ROOT / 'methods')]
 import analyze
 import check as actors
@@ -16,6 +16,7 @@ def rows(filename):
 def verify():
     if not __debug__:
         raise RuntimeError('Run Python with assertions enabled')
+    check_final()
     check()
     actors.check()
     assert analyze.analyze() == json.loads((ROOT/'experiments/summary.json').read_text(encoding='utf8'))

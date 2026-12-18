@@ -1,6 +1,8 @@
 # 커피 배달 실험을 이어서 편집하는 방법
 
-처음 읽을 자료는 [24쪽 한국어 원고](report/manuscript.ko.md)입니다. [제출 PDF](submission/202655251_report.pdf)와 [제출 영상](submission/202655251_video.mp4)은 최종 상태를 확인하는 기준입니다. 저장소 화면에서 큰 영상이 재생되지 않으면 [MP4 원본](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/submission/202655251_video.mp4)을 내려받으세요. 영상의 길이는 3분 20초입니다.
+**[최종 제출 ZIP](final/README.md)** 안에는 실제 제출한 10쪽 보고서와 영상이 있습니다. 현재 제출본을 검토할 때는 이 파일부터 여세요. 아래 원고와 편집 정보는 24쪽 분량의 이전 버전을 기준으로 합니다. [복원, 학습과 영상 제작 자료](supplement/README.md)도 함께 보관했습니다.
+
+자세한 실험 설계를 읽을 자료는 [24쪽 한국어 원고](report/manuscript.ko.md)입니다. [이전 PDF](submission/202655251_report.pdf)와 [이전 영상](submission/202655251_video.mp4)은 편집 전 상태를 확인하는 기준입니다. 저장소 화면에서 큰 영상이 재생되지 않으면 [MP4 원본](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/submission/202655251_video.mp4)을 내려받으세요. 영상의 길이는 3분 20초입니다.
 
 ## 먼저 확인할 세 장면
 
@@ -31,6 +33,6 @@
 
 ## 보존 범위
 
-제출 당시 학번과 이름이 있는 PDF 및 소리가 들어간 MP4를 그대로 보관했습니다. 개인 촬영 원본, 동료의 연구실 스캔, 정밀 장면 전체, 상용 로봇과 인물 자산, 개별 실행의 전체 상태 파일은 포함하지 않았습니다. 비교 영상과 PDF에 담긴 그림은 열어볼 수 있습니다. 저장소만으로 검증 가능한 범위는 [검증 도구](tools/verify.py)에 명시돼 있습니다.
+[최종본](final/README.md)과 [이전 원본](submission)은 서로 다른 파일입니다. 촬영 원본, 동료의 스캔, 정밀 장면 전체, 외부 자산, 학습 재개용 체크포인트와 전체 상태 기록은 배포하지 않습니다.
 
-제출용 두 파일의 SHA-256은 [원본 목록](submission/SHA256SUMS)에 있습니다. Python 3.11 이상에서 `python tools/package.py --zip`을 실행하면 `build`에 새 제출용 ZIP이 생깁니다. 이 도구는 제출 원본을 묶습니다. 수정본을 제출하려면 먼저 원본과 별도의 이름으로 저장하고 내용을 검토하세요.
+Python 3.11 이상에서 `python tools/package.py --zip`을 실행하면 최종 ZIP을 검증한 뒤 `build`에 복사합니다. `python tools/package.py --previous`는 이전 버전 ZIP을 `build/previous`에 생성합니다.

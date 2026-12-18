@@ -2,11 +2,15 @@
 
 ## 커피 한 잔을 옮기는 법
 
+**[최종 제출 ZIP 다운로드](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/final/202655251_hw2.zip)**
+
+[최종 제출본](final/README.md)은 10쪽 보고서와 3분 20초 비교 영상입니다. [이전 버전](submission)은 편집 전의 24쪽 보고서와 영상입니다. [추가 연구 자료](supplement/README.md)에는 공간 복원과 시뮬레이션, 분석 및 음향 제작에 사용한 코드와 결과를 보관했습니다.
+
 Unitree G1이 커피머신에서 세척수를 받고, 원두통을 열어 잔량을 확인한 뒤 에스프레소를 뽑습니다. 두 손가락으로 종이컵을 잡고 사람, 문, 의자와 젖은 바닥을 지나 책상에 내려놓는 과정을 시뮬레이션했습니다.
 
 **[다른 AI와 편집을 시작하는 방법](HANDOFF.ko.md)**
 
-[제출 보고서 PDF](submission/202655251_report.pdf)　[소리 포함 비교 영상 MP4 내려받기](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/submission/202655251_video.mp4)　[본문과 그래프 읽기](report/manuscript.ko.md)
+[이전 보고서 PDF](submission/202655251_report.pdf)　[이전 영상 MP4 내려받기](https://raw.githubusercontent.com/jumincho/LabTwin-CoffeeBot/main/submission/202655251_video.mp4)　[본문과 그래프 읽기](report/manuscript.ko.md)
 
 [![커피를 들고 통로로 돌아서는 로봇](report/images/page-01-1.jpg)](submission/202655251_video.mp4)
 
@@ -39,11 +43,11 @@ python tools/verify.py
 python tools/package.py --zip
 ```
 
-두 번째 스크립트는 제출 PDF와 MP4만 담은 `build/202655251_hw2.zip`을 만듭니다.
+패키지 도구는 최종 제출 ZIP을 검증한 뒤 동일한 `build/202655251_hw2.zip`을 만듭니다.
 
 ## Paper cup experiment
 
-The [editing guide](HANDOFF.ko.md) links the original submission, editable Korean paper, image and chart assets, frame measurements, sound cues, 1,024 matched scenes under six conditions and selected actor weights. The CPU checks run offline once NumPy is available. The [research code](methods/README.md) records the simulator and training logic. Rerunning the full experiment also requires the private 3D scene, licensed robot assets, simulator and training intermediates. A range check and the machine sequence use explicit rules. The cup remains a free rigid body through contact, walking and release. These are simulation results.
+The [editing guide](HANDOFF.ko.md) links the final archive, the earlier editable Korean paper, image and chart assets, frame measurements, sound cues, 1,024 matched scenes under six conditions and selected actor weights. The CPU checks run offline once NumPy is available. The [research code](methods/README.md) records the simulator and training logic. Rerunning the full experiment also requires the private 3D scene, licensed robot assets, simulator and training intermediates. A range check and the machine sequence use explicit rules. The cup remains a free rigid body through contact, walking and release. These are simulation results.
 
 ## Earlier demonstration
 

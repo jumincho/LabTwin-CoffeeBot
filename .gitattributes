@@ -7,3 +7,5 @@
 /report/*.html text eol=lf
 /report/*.md text eol=lf
 /report/charts/*.svg text eol=lf
+/final/*.zip binary
+/supplement/** text eol=lf
