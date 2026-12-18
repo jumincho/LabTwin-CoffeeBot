@@ -1,10 +1,20 @@
 # LabTwin CoffeeBot
 
-A Unitree G1 simulation for espresso preparation, spill-aware bipedal transport and desk placement. The controller combines a pretrained walking policy, an online PPO hand policy and a small learned decision table for conflicts along a route.
+A simulated Unitree G1 prepares espresso, carries a paper cup on foot and releases it on a lab desk. The study compares policies at matched start poses and goal positions. People, doors, chairs and floor conditions vary across trials.
 
-**[한국어 실험 노트](RESULTS.ko.md) · [Reduced-model results](results/bench.json) · [Isaac Lab runs](results/experiments.json)**
+## Paper cup experiment
 
-## What was tested
+The cup stays a free rigid body through grasp, transport and release. The robot uses a two-finger gripper, a public walking policy and learned corrections for contact, motion and placement. A range check and the machine sequence use explicit rules. The public [method examples](paper_cup/README.md) isolate the liquid calculation, bean-level decision, delayed reward and PPO update. They run on synthetic inputs. The full laboratory scene, training runs, personal recordings and third-party assets remain private.
+
+## Earlier demonstration
+
+The rest of this guide describes the first demonstration. Its walking policy, hand controller, cup support and conflict decision table differ from the paper cup experiment. The numbers below belong to the earlier system.
+
+- [한국어 실험 노트](RESULTS.ko.md)
+- [Reduced-model results](results/bench.json)
+- [Isaac Lab runs](results/experiments.json)
+
+### What was tested
 
 | Trial in the original scene | Outcome | Estimated loss |
 |---|---|---:|
